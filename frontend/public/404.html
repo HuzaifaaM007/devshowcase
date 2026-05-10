@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>DevShowcase</title>
+    <script>
+      // GitHub Pages SPA fix: redirect to index with the path stored in sessionStorage
+      var path = window.location.pathname.replace('/devshowcase', '');
+      sessionStorage.setItem('redirect', path);
+      window.location.replace('/devshowcase');
+    </script>
+  </head>
+  <body></body>
+</html>

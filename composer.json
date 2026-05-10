@@ -1,0 +1,27 @@
+{
+    "name": "devshowcase/backend",
+    "description": "DevShowcase PHP Backend",
+    "type": "project",
+    "require": {
+        "php": ">=8.1"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10"
+    },
+    "autoload": {
+        "psr-4": {
+            "DevShowcase\\": "backend/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "DevShowcase\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit --testdox"
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}

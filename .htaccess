@@ -1,0 +1,10 @@
+RewriteEngine On
+
+# Route all /api/* requests to backend/api/index.php
+RewriteCond %{REQUEST_URI} ^/api/
+RewriteRule ^api/(.*)$ backend/api/index.php [QSA,L]
+
+# Route everything else to React build (SPA)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ frontend/build/index.html [QSA,L]
